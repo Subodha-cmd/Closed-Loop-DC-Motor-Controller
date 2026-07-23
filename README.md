@@ -51,16 +51,21 @@ Ref. Speed (Vset) ──► Subtractor (Error) ──► PID Controller ──�
 ## Repository Structure
 
 ```
-.
-├── PID controller/         # SPICE / circuit simulation files for the PID stage
-├── figures/                # Breadboard implementation photos
-│   ├── 1.png
-│   └── 2.png
+PID controller/
+├── .vscode/
+├── include/
+├── lib/
+├── src/
+├── test/
+├── .gitignore
+├── platformio.ini
+├── 1.png                   # Breadboard implementation - view 1
+├── 2.png                   # Breadboard implementation - view 2
 ├── fv_cov2.asc             # LTspice netlist for the Frequency-to-Voltage converter
-└── README.md
+└── README.md               # (this file)
 ```
 
-> Add further sub-circuit folders (triangular wave generator, PWM comparator, motor driver, subtractor) as they're uploaded, following the same pattern as `PID controller/`.
+> This README lives inside the `PID controller/` folder alongside its images and simulation files. Add further sub-circuit folders (triangular wave generator, PWM comparator, motor driver, subtractor) at the repo root as they're uploaded.
 
 ## Key Design Blocks
 
@@ -90,9 +95,9 @@ All circuit blocks were validated in SPICE prior to hardware assembly — see th
 The full analog control loop was prototyped on a solderless breadboard, isolating the high-current motor driving path from the sensitive high-impedance PID input stages to minimise noise coupling.
 
 <p align="center">
-  <img src=".1.png" alt="Breadboard Implementation - View 1" width="450">
+  <img src="./1.png" alt="Breadboard Implementation - View 1" width="450">
   &nbsp;
-  <img src=".2.png" alt="Breadboard Implementation - View 2" width="450">
+  <img src="./2.png" alt="Breadboard Implementation - View 2" width="450">
 </p>
 
 *Figure: Breadboard implementation of the fully analog PID DC motor speed controller.*
