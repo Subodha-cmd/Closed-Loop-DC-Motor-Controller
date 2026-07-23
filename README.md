@@ -90,9 +90,9 @@ All circuit blocks were validated in SPICE prior to hardware assembly — see th
 The full analog control loop was prototyped on a solderless breadboard, isolating the high-current motor driving path from the sensitive high-impedance PID input stages to minimise noise coupling.
 
 <p align="center">
-  <img src="./figures/1.png" alt="Breadboard Implementation - View 1" width="450">
+  <img src=".1.png" alt="Breadboard Implementation - View 1" width="450">
   &nbsp;
-  <img src="./figures/2.png" alt="Breadboard Implementation - View 2" width="450">
+  <img src=".2.png" alt="Breadboard Implementation - View 2" width="450">
 </p>
 
 *Figure: Breadboard implementation of the fully analog PID DC motor speed controller.*
